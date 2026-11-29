@@ -1,0 +1,28 @@
+{
+  "version": "2.1.0",
+  "description": "Document management",
+  "homepage": "https://github.com/JUNHUI-721/doculens",
+  "license": "Proprietary",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/JUNHUI-721/doculens/releases/download/v2.1.0/DocuLensIntl-v2.1.0-20261129-portable.exe",
+      "hash": "729f6ef468a5f6ec3620220faa1c2312256479732b6a576233c68f936f07bb39"
+    }
+  },
+  "bin": [
+    [
+      "doculens",
+      "DocuLensIntl-v2.1.0-20261129-portable.exe"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/JUNHUI-721/doculens"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/JUNHUI-721/doculens/releases/download/v$version/DocuLensIntl-v$version-20261129-portable.exe"
+      }
+    }
+  }
+}
