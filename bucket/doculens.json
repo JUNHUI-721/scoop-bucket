@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/JUNHUI-721/doculens/releases/download/v2.1.1/DocuLensIntl-v2.1.1-20261129-portable.exe",
-      "hash": "5aa9aa3d789b6732d3af0206fc57ad4c81212381695c54c52903ee76a1205215"
+      "hash": "44b11fd25080aa8f0e0a7df90a6832b5335b5794daae36430defc296ad589a90"
     }
   },
   "bin": [
@@ -17,12 +17,5 @@
   ],
   "checkver": {
     "github": "https://github.com/JUNHUI-721/doculens"
-  },
-  "autoupdate": {
-    "architecture": {
-      "64bit": {
-        "url": "https://github.com/JUNHUI-721/doculens/releases/download/v$version/DocuLensIntl-v$version-20261129-portable.exe"
-      }
-    }
   }
 }
